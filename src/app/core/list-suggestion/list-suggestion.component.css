@@ -1,0 +1,123 @@
+.suggestions-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.search-bar {
+  margin-bottom: 30px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+}
+
+.suggestions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.suggestion-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.suggestion-title {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.suggestion-meta {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #666;
+}
+
+.suggestion-category {
+  background: #e3f2fd;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.suggestion-description {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.status-badge {
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.status-acceptee {
+  background: #4caf50;
+  color: white;
+}
+
+.status-refusee {
+  background: #f44336;
+  color: white;
+}
+
+.status-attente {
+  background: #ff9800;
+  color: white;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.like-button, .favorite-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.like-button {
+  background: #2196f3;
+  color: white;
+}
+
+.favorite-button {
+  background: #ffc107;
+  color: white;
+}
+
+.like-button:hover {
+  background: #1976d2;
+}
+
+.favorite-button:hover {
+  background: #ffa000;
+}
+
+.no-results {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+  font-size: 18px;
+}
